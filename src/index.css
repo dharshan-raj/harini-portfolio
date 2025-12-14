@@ -1,11 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap');
+
+:root{
+  /* Professional, light theme palette */
+  --bg: #dfe9ef; /* page background - darker blue-gray with subtle depth */
+  --card-bg: #ffffff; /* card / surface */
+  --text: #0f1724; /* primary text - dark slate */
+  --muted: #6b7280; /* secondary text - medium gray */
+  --accent: #0a66c2; /* primary accent - professional blue */
+  --accent-2: #17a2b8; /* secondary accent - teal */
+  --glass: rgba(255,255,255,0.8); /* subtle glass effect */
+  --radius: 12px;
+  --shadow-1: 0 10px 30px rgba(15,23,36,0.06); /* soft shadow for light bg */
+  --max-width: 1100px;
+  --heading-font: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --body-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --gap: 20px;
+}
+
+/* Dark theme variables (applies when [data-theme="dark"] is set on <html> or <body>) */
+[data-theme="dark"]{
+  --bg: #0B1220;
+  --card-bg: #0F1724;
+  --text: #E6EEF8;
+  --muted: #9AA4B2;
+  --accent: #0EA5FF;
+  --accent-2: #22C1B6;
+  --glass: rgba(255,255,255,0.04);
+  --border: rgba(255,255,255,0.06);
+  --shadow-1: 0 12px 40px rgba(2,6,23,0.7);
+}
+
+body[data-theme="dark"]{background: linear-gradient(180deg,#071020,#0B1220);}
+
+*{box-sizing:border-box}
+
+html,body,#root{height:100%}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg);
+  background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0 1px, transparent 1px 12px), radial-gradient(circle at 10% 20%, rgba(10,102,194,0.02), transparent 20%);
+  background-blend-mode: overlay;
+  color: var(--text);
+  font-family: var(--body-font);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  -webkit-font-feature-settings: "kern" 1;
 }
+
+/* Layout helpers */
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+/* Card / surface styles */
+.card{background:var(--card-bg);border-radius:var(--radius);box-shadow:var(--shadow-1);padding:18px}
+
+/* Buttons */
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;transition:transform .12s ease,box-shadow .12s ease}
+.btn.primary{background:var(--accent);color:#fff;border:none;box-shadow:0 6px 18px rgba(10,102,194,0.18)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,102,194,0.14)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(10,102,194,0.12)}
+
+/* Headings */
+h1,h2,h3,h4{font-family:var(--heading-font);color:var(--text);margin:0 0 8px}
+
+/* Small utilities */
+.muted{color:var(--muted)}
+
+/* Smooth utility transitions for interactive elements */
+button,a{transition:all .12s ease}
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',

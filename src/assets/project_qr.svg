@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a66c2" />
+      <stop offset="1" stop-color="#22c1b6" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="#ffffff" />
+  <rect x="14" y="14" width="452" height="272" rx="10" fill="url(#g)" opacity="0.08" />
+  <g transform="translate(40,40)" fill="#0f1724">
+    <rect x="0" y="0" width="120" height="120" fill="#0f1724" rx="8"/>
+    <rect x="10" y="10" width="30" height="30" fill="#fff"/>
+    <rect x="50" y="10" width="20" height="20" fill="#fff"/>
+    <rect x="10" y="50" width="20" height="20" fill="#fff"/>
+    <rect x="40" y="40" width="40" height="40" fill="#fff"/>
+  </g>
+  <text x="180" y="120" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#0f1724">QR Code Generator</text>
+  <text x="180" y="150" font-family="Inter, Arial, sans-serif" font-size="14" fill="#6b7280">Python app to create and save QR codes</text>
+</svg>

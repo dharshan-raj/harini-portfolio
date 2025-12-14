@@ -1,0 +1,6 @@
+.contact{padding:60px 20px}
+.container{max-width:700px;margin:0 auto}
+.contact-form{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.contact-form input,.contact-form textarea{padding:12px;border-radius:10px;border:1px solid rgba(15,23,36,0.06);background:var(--card-bg)}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:rgba(10,102,194,0.18);box-shadow:0 6px 20px rgba(10,102,194,0.06)}
+.contact-form .btn{width:160px}

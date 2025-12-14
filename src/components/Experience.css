@@ -1,0 +1,4 @@
+.experience{padding:60px 20px}
+.container{max-width:var(--max-width);margin:0 auto}
+.exp-list{display:flex;flex-direction:column;gap:16px;margin-top:12px}
+.exp-item{padding:18px;border-radius:var(--radius);border:1px solid rgba(15,23,36,0.04);background:var(--card-bg)}
